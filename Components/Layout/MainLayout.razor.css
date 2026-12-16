@@ -31,6 +31,11 @@ main {
   margin-left: 0;
 }
 
+.top-row span {
+  color: #68d1f8; /* Sundance logo color */
+  margin-left: 1rem;
+}
+
 .top-row ::deep a,
 .top-row ::deep .btn-link {
   white-space: nowrap;

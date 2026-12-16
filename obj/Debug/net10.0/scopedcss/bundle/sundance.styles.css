@@ -32,6 +32,11 @@ main[b-bvn7iql0dp] {
   margin-left: 0;
 }
 
+.top-row span[b-bvn7iql0dp] {
+  color: #68d1f8; /* Sundance logo color */
+  margin-left: 1rem;
+}
+
 .top-row[b-bvn7iql0dp]  a,
 .top-row[b-bvn7iql0dp]  .btn-link {
   white-space: nowrap;
@@ -374,4 +379,10 @@ main[b-bvn7iql0dp] {
         height: 80px;
         opacity: 0;
     }
+}
+/* /Components/Pages/Home.razor.rz.scp.css */
+.banner[b-wlgv7e9mak] {
+  display: block;
+  width: 100%;
+  height: auto;
 }

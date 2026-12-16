@@ -81,5 +81,7 @@ C:\Users\nefiz\OneDrive\Documentos\sundance\obj\Debug\net10.0\refint\sundance.dl
 C:\Users\nefiz\OneDrive\Documentos\sundance\obj\Debug\net10.0\sundance.pdb
 C:\Users\nefiz\OneDrive\Documentos\sundance\obj\Debug\net10.0\sundance.genruntimeconfig.cache
 C:\Users\nefiz\OneDrive\Documentos\sundance\obj\Debug\net10.0\ref\sundance.dll
-C:\Users\nefiz\OneDrive\Documentos\sundance\obj\Debug\net10.0\compressed\si914ivpip-{0}-jtiinuh1te-jtiinuh1te.gz
-C:\Users\nefiz\OneDrive\Documentos\sundance\obj\Debug\net10.0\compressed\2rjs140t6k-{0}-jtiinuh1te-jtiinuh1te.gz
+C:\Users\nefiz\OneDrive\Documentos\sundance\obj\Debug\net10.0\sundance.sourcelink.json
+C:\Users\nefiz\OneDrive\Documentos\sundance\obj\Debug\net10.0\scopedcss\Components\Pages\Home.razor.rz.scp.css
+C:\Users\nefiz\OneDrive\Documentos\sundance\obj\Debug\net10.0\compressed\si914ivpip-{0}-wjxpwa41tp-wjxpwa41tp.gz
+C:\Users\nefiz\OneDrive\Documentos\sundance\obj\Debug\net10.0\compressed\2rjs140t6k-{0}-wjxpwa41tp-wjxpwa41tp.gz

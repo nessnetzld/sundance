@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sundance")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5cbc40d0252e22cfc49a00211e863dabcfaeef11")]
 [assembly: System.Reflection.AssemblyProductAttribute("sundance")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sundance")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
